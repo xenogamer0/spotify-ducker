@@ -1,0 +1,6 @@
+config.json
+state.json
+duck.log
+duck.log.old
+__pycache__/
+venv/
